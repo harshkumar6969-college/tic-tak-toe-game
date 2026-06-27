@@ -1,0 +1,110 @@
+.buttons {
+    display: grid;
+    grid-template-areas:  "aa bb cc"
+                            "dd ee ff"
+                            "gg hh ii"
+                            "jj kk ll";
+    height: 200px;
+    width: 200px;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    grid-template-rows: repeat(4, minmax(0,1fr));
+    gap: 2px;
+    box-sizing: border-box
+}
+.btn1 {
+    grid-area: aa;
+    text-decoration: none;
+    font-size: 20px;
+
+}
+.btn1:disabled{
+    color: inherit;
+    cursor: not-allowed
+}
+.btn2 {
+    grid-area: bb;
+       font-size: 20px;
+}
+.btn2:disabled{
+    color: inherit;
+    cursor: not-allowed
+}
+.btn3 {
+    grid-area: cc;
+       font-size: 20px;
+}
+.btn3:disabled{
+    color: inherit;
+    cursor: not-allowed
+}
+.btn4 {
+    grid-area: dd;
+       font-size: 20px;
+}
+.btn4:disabled{
+    color: inherit;
+    cursor: not-allowed
+}
+.btn5 {
+    grid-area: ee;
+       font-size: 20px;
+}
+.btn5:disabled{
+    color: inherit;
+    cursor: not-allowed
+}
+.btn6 {
+    grid-area: ff;
+       font-size: 20px;
+}
+.btn6:disabled{
+    color: inherit;
+    cursor: not-allowed
+}
+.btn7 {
+    grid-area: gg;
+       font-size: 20px;
+}
+.btn7:disabled{
+    color: inherit;
+    cursor: not-allowed
+}
+.btn8 {
+    grid-area: hh;
+       font-size: 20px;
+}
+.btn8:disabled{
+    color: inherit;
+    cursor: not-allowed
+}
+.btn9 {
+    grid-area: ii;
+       font-size: 20px;
+}
+.btn9:disabled{
+    color: inherit;
+    cursor: not-allowed
+}
+.reload {
+    grid-area: kk;
+}
+header {
+    display: flex;
+    place-items: center;
+    align-items: center;
+    justify-content: center;
+}
+.check{
+    grid-area: kk;
+    width: 100%;   
+}
+body {
+    overflow: hidden;
+    font-family: "Google Sans", sans-serif
+}
+.top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
